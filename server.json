@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.vcc/mcp",
+  "title": "Vcc.io",
+  "description": "No-KYC crypto virtual cards & wallet: pricing, merchant acceptance, balances, and card issuing.",
+  "version": "1.1.1",
+  "websiteUrl": "https://vcc.io/cli",
+  "repository": {
+    "url": "https://github.com/thehaseebhamza/vccdotio-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://vcc.io/pwa/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://vcc.io/pwa/icons/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://vcc.io/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vcc.io/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer token (Sanctum) for account and Card API tools. Public tools need no key.",
+          "placeholder": "Bearer <token>",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

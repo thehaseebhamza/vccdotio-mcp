@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vcc-cli"
+version = "1.0.0"
+description = "Vcc.io command-line client and stdio MCP proxy"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [
+    { name = "Vcc.io", email = "hello@vcc.io" }
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://vcc.io"
+Documentation = "https://vcc.io/cli"
+Repository = "https://github.com/thehaseebhamza/vccdotio-mcp"
+MCP = "https://vcc.io/mcp"
+
+[project.scripts]
+vcc = "vcc.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vcc*"]
